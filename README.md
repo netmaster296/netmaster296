@@ -4,18 +4,20 @@
 
 [LinkedIn](https://www.linkedin.com/in/jack-mann-cissp-pmp-91368512a/)
 
-Systems programming, reverse engineering, open-data infrastructure, and technology/IP law.
+Systems programming, low-level networking & assembly, reverse engineering, open-data infrastructure, and technology/IP law.
 
 ## Featured Work
 
 | Project | Stack | Summary |
 |---|---|---|
 | [**project-redemption**](https://github.com/netmaster296/project-redemption) | Rust, WGSL | Standalone 30-crate engine implementation compatible with *Star Wars: Knights of the Old Republic II — The Sith Lords* data files (NWScript VM, pure-Rust Bink 1 decoder, wgpu renderer, walkmesh, rules, combat, dialogue, saves). |
-| [**newnet**](https://github.com/netmaster296/newnet) | Rust | Identity-first encrypted UDP session layer proof of concept (`Noise_IK_25519_ChaChaPoly_SHA256`, written wire spec, attack scoreboard, trace replay harness). |
+| [**newnet**](https://github.com/netmaster296/newnet) | Rust, x86_64 ASM | Identity-first encrypted UDP session layer & gateway (`Noise_IK_25519_ChaChaPoly_SHA256`, stateless cookie, RFC 9002 loss/PTO, NewReno & BBRv1, QUIC-style connection migration, `newnet-gate` TCP/UDP/DNS proxy, Wireshark dissector, and x86_64 AVX2/SSE4.2/BSF inline assembly achieving 35.9× ACK-scan & 62.7× CRC32C speedups and 447 Mbps encrypted UDP loopback). |
+| [**Algorithmic-Trading**](https://github.com/netmaster296/Algorithmic-Trading) | Rust, x86_64 ASM, Python | Zero-allocation Price-Time Priority Limit Order Book (`10.6M ops/s`, `50.1 ns` p50), lock-free SPSC ring buffer (`110.8M msgs/s`), binary OUCH (TCP) & ITCH (UDP + SSE4.2 CRC-32C) wire protocols, `tzcnt`/`lzcnt` 4,096-tick ASM bitmap scanner, and CPCV momentum strategy research. |
+| [**Quantum-Connection-Protocol**](https://github.com/netmaster296/Quantum-Connection-Protocol) | Python, Rust, Qiskit | BB84 & E91 (CHSH Bell-inequality) QKD simulator with 25.8M pulses/s vectorized channel, Lim et al. (2014) finite-key decoy bounds, LDPC BP vs. CASCADE/Winnow reconciliation, $O(n \log n)$ FFT Toeplitz privacy amplification, and `QKD1` binary wire protocol with Wegman–Carter MAC (`655 MiB/s` Rust FFI) & live MITM defense. |
+| [**courtlistener-workbench**](https://github.com/netmaster296/courtlistener-workbench) | Rust, x86_64 AVX2, Python, DuckDB | Reproducible CourtListener bulk-data warehouse with FK orphan quarantine, DuckDB/Parquet ETL, and native `citgraph-rs` AVX2 ASM graph engine (`871M edges/s` PageRank & Kleinberg HITS, iterative Tarjan SCC, precedent lineage). |
+| [**variant-workbench**](https://github.com/netmaster296/variant-workbench) | Rust, x86_64 AVX2, Python, DuckDB | Reproducible GRCh38 genetic variant warehouse (~768 GB public sources -> 5.53 GiB SHA-256-verified tables) plus `varscan-rs` AVX2 ASM VCF 4.2/BGZF scanner (`451 MB/s`, `3.74M variants/s`) and $O(\log N + k)$ augmented interval tree (`3.42M queries/s`). |
 | [**decomp-ai-reference-guide**](https://github.com/netmaster296/decomp-ai-reference-guide) | Legal Research | U.S., EU, and UK legal reference guide on game decompilation, DMCA § 1201, EULAs, clean-room reimplementations, and AI-assisted modding. |
-| [**NOLakeIndex**](https://github.com/netmaster296/NOLakeIndex) | C#, HarmonyX | Spatial grid index for *Nuclear Option* (`NOCustomMaps`); 20x–80x `LakeAt` speedup verified with 0 mismatches across 200M+ offline test points and runtime self-auditing. |
-| [**variant-workbench**](https://github.com/netmaster296/variant-workbench) | Python, DuckDB, Parquet | Reproducible GRCh38 genetic variant warehouse integrating ~768 GB of public sources (gnomAD v4.1, ClinVar, GENCODE, GWAS Catalog, GTEx, MaveDB) into 5.53 GiB of SHA-256-verified release tables. |
-| [**CascadiaFalling**](https://github.com/netmaster296/CascadiaFalling) & [**NOAIFlightFix**](https://github.com/netmaster296/NOAIFlightFix) | C#, GIS, Unity | 400 km Puget Sound custom map/mission and BepInEx gameplay/AI/weather plugins ([`NOGridLetters`](https://github.com/netmaster296/NOGridLetters), [`NOCloudDeck`](https://github.com/netmaster296/NOCloudDeck), [`NOAirbaseLightsFix`](https://github.com/netmaster296/NOAirbaseLightsFix)) — **14,100+ GitHub release downloads**. |
+| [**NOLakeIndex**](https://github.com/netmaster296/NOLakeIndex) & [**CascadiaFalling**](https://github.com/netmaster296/CascadiaFalling) | C#, HarmonyX, GIS, Unity | Spatial grid index (20×–80× `LakeAt` speedup across 200M+ verified test points), 400 km Puget Sound custom map, and BepInEx plugins ([`NOAIFlightFix`](https://github.com/netmaster296/NOAIFlightFix), [`NOGridLetters`](https://github.com/netmaster296/NOGridLetters), [`NOCloudDeck`](https://github.com/netmaster296/NOCloudDeck), [`NOAirbaseLightsFix`](https://github.com/netmaster296/NOAirbaseLightsFix)) — **14,100+ GitHub release downloads**. |
 
 ## Upstream Open-Source Contributions
 
